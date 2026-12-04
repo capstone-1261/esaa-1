@@ -1,0 +1,626 @@
+/* =========================================
+   GOOGLE FONTS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+/* =================================
+   CONTACT PAGE LAYOUT
+================================= */
+
+.wp-block-columns.contact-layout {
+    display: grid !important;
+    grid-template-columns: 1fr 2fr !important;
+    gap: 40px !important;
+    align-items: start !important;
+    width: 100% !important;
+}
+
+.wp-block-columns.contact-layout > .wp-block-column {
+    width: 100% !important;
+    min-width: 0 !important;
+    flex-basis: auto !important;
+    margin: 0 !important;
+}
+
+/* Form width */
+
+.contact-layout .wpforms-container {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.contact-layout .wpforms-field input,
+.contact-layout .wpforms-field textarea,
+.contact-layout .wpforms-field select {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* =================================
+   ESAA TYPOGRAPHY
+================================= */
+
+.contact-layout h1,
+.contact-layout h2,
+.contact-layout h3,
+.contact-layout h4 {
+    font-family: 'Montserrat', sans-serif !important;
+    color: #1F2B45 !important;
+    font-weight: 800 !important;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+/* Gold underline under headings */
+
+.contact-layout h3::after,
+.contact-layout h4::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 80px;
+    height: 4px;
+    background-color: #D9AD1D;
+    border-radius: 2px;
+    box-shadow: 0 0 12px rgba(217, 173, 29, 0.6);
+}
+
+/* Body text */
+
+.contact-layout p,
+.contact-layout li,
+.contact-layout a {
+    font-family: 'Poppins', sans-serif !important;
+    color: #000000 !important;
+}
+
+/* =================================
+   FORM
+================================= */
+
+#wpforms-68 {
+    background-color: #FFFFFF !important;
+}
+
+/* Labels */
+
+#wpforms-68 .wpforms-field-label {
+    font-family: 'Poppins', sans-serif !important;
+    color: #000000 !important;
+    font-weight: 600 !important;
+}
+
+/* Fields */
+
+#wpforms-68 input,
+#wpforms-68 textarea,
+#wpforms-68 select {
+    font-family: 'Poppins', sans-serif !important;
+    background-color: #7C7C7C !important;
+    border: 1px solid #7C7C7C !important;
+    color: #000000 !important;
+    border-radius: 3px !important;
+    padding: 12px !important;
+    box-shadow: none !important;
+}
+
+/* Placeholders */
+
+#wpforms-68 input::placeholder,
+#wpforms-68 textarea::placeholder {
+    color: #000000 !important;
+    opacity: 1;
+}
+
+/* Focus */
+
+#wpforms-68 input:focus,
+#wpforms-68 textarea:focus,
+#wpforms-68 select:focus {
+    border-color: #1F2B45 !important;
+    outline: none !important;
+}
+
+/* Links */
+
+.contact-layout a {
+    color: #1F2B45 !important;
+    text-decoration: underline;
+}
+
+.contact-layout a:hover {
+    color: #D9AD1D !important;
+}
+
+/* Send Message Button */
+
+#wpforms-68 .wpforms-submit {
+    background-color: #D9AD1D !important;
+    color: #1F2B45 !important;
+    border: none !important;
+    border-radius: 3px !important;
+    padding: 12px 24px !important;
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 700 !important;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(217, 173, 29, 0.5) !important;
+}
+
+#wpforms-68 .wpforms-submit:hover {
+    background-color: #1F2B45 !important;
+    color: #FFFFFF !important;
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+
+    .wp-block-columns.contact-layout {
+        grid-template-columns: 1fr !important;
+    }
+
+    #wpforms-68 {
+        width: 100% !important;
+    }
+
+    #wpforms-68 input,
+    #wpforms-68 textarea,
+    #wpforms-68 select {
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+}
+
+
+
+
+
+
+/* =========================================
+   EVENTS PAGE GENERAL STYLING
+========================================= */
+
+.events-page {
+    max-width: 1550px;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-family: 'Poppins', sans-serif;
+    color: #1F2B45;
+    box-sizing: border-box;
+}
+
+.events-page h1,
+.events-page h2,
+.events-page h3,
+.events-page h4,
+.events-page h5 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #1F2B45;
+}
+
+.events-page p,
+.events-page a,
+.events-page button {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================================
+   HERO / COVER SECTION
+========================================= */
+
+.events-page .events-hero {
+    position: relative !important;
+
+    /* Full-width cover */
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+
+    /* Height and spacing */
+    height: 350px !important;
+    min-height: 350px !important;
+    margin: 0 !important;
+    padding: 40px 20px !important;
+
+    /* Content positioning */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    text-align: center !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+/* Cover background image */
+
+.events-page .events-hero .wp-block-cover__image-background {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    z-index: 0 !important;
+}
+
+/* Dark background overlay */
+
+.events-page .events-hero .wp-block-cover__background {
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 1 !important;
+}
+
+/* Cover text container */
+
+.events-page .events-hero .wp-block-cover__inner-container {
+    position: relative !important;
+    z-index: 2 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Inner group */
+
+.events-page .events-hero .wp-block-cover__inner-container > .wp-block-group {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+}
+
+/* Hero heading */
+
+.events-page .events-hero h1,
+.events-page .events-hero h2 {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 800 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    text-align: center !important;
+    margin-bottom: 15px;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Hero paragraphs */
+
+.events-page .events-hero p {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 18px !important;
+    color: #D3D3D3 !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    text-align: center !important;
+    margin-bottom: 10px;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+
+/* =========================================
+   FEATURED EVENT SECTION
+========================================= */
+
+.events-page .featured-event {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 30px !important;
+
+    margin: 70px 0 100px !important;
+    position: relative !important;
+    clear: both !important;
+}
+
+.featured-event .wp-block-column:first-child,
+.featured-event .wp-block-column:last-child {
+    flex: 1 !important;
+    min-width: 0;
+}
+
+/* Featured image */
+
+.featured-event img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Featured heading */
+
+.featured-event h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 800;
+    color: #1F2B45;
+    margin-bottom: 15px;
+}
+
+/* Featured description */
+
+.featured-event p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #555555;
+}
+
+/* Featured event label */
+
+.featured-event p:first-child {
+    color: #1F2B45;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   UPCOMING EVENTS HEADING
+========================================= */
+
+.events-page > .wp-block-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #1F2B45;
+    margin-bottom: 40px;
+}
+
+
+/* =========================================
+   EVENTS GRID / CARDS
+========================================= */
+
+.events-page .events-grid {
+    display: flex !important;
+    gap: 25px !important;
+    margin-bottom: 40px !important;
+    align-items: stretch !important;
+}
+
+/* Individual cards */
+
+.events-grid > .wp-block-column {
+    flex: 1 !important;
+    min-width: 0;
+
+    background: #FFFFFF;
+    border: 1px solid #E6E6E6;
+    border-radius: 8px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(31, 43, 69, 0.10);
+    transition: 0.3s ease;
+}
+
+/* Card hover */
+
+.events-grid > .wp-block-column:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(31, 43, 69, 0.15);
+}
+
+/* Card images */
+
+.events-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Card headings */
+
+.events-grid h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1F2B45;
+    font-size: 19px;
+    font-weight: 700;
+    padding: 15px 15px 5px;
+    margin: 0;
+}
+
+/* Card descriptions */
+
+.events-grid p {
+    font-family: 'Poppins', sans-serif;
+    color: #555555;
+    font-size: 14px;
+    padding: 0 15px;
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   VIEW EVENTS BUTTONS
+========================================= */
+
+.events-grid .wp-block-button {
+    width: 100%;
+    padding: 10px 15px 15px;
+    box-sizing: border-box;
+}
+
+.events-grid .wp-block-button__link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 45px;
+
+    background: #1F2B45 !important;
+    color: #FFFFFF !important;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+
+    text-align: center;
+    text-decoration: none;
+
+    padding: 12px 20px !important;
+    border-radius: 5px;
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+
+.events-grid .wp-block-button__link:hover {
+    background: #D9AD1D !important;
+    color: #1F2B45 !important;
+}
+
+/* =========================================
+   FEATURED EVENT BUTTON
+========================================= */
+
+.events-page .featured-event .wp-block-button__link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #1F2B45 !important;
+    color: #FFFFFF !important;
+
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+
+    padding: 12px 28px !important;
+    border-radius: 5px;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.events-page .featured-event .wp-block-button__link:hover {
+    background: #D9AD1D !important;
+    color: #1F2B45 !important;
+}
+/* =========================================
+   LOAD MORE BUTTON
+========================================= */
+
+.events-page .load-more-button {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.events-page .load-more-button .wp-block-button__link {
+    width: 500px;
+    max-width: 100%;
+
+    background: #D9AD1D !important;
+    color: #1F2B45 !important;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+
+    padding: 14px 30px !important;
+    border-radius: 5px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+/* Load More hover */
+
+.events-page .load-more-button .wp-block-button__link:hover {
+    background: #1F2B45 !important;
+    color: #FFFFFF !important;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Hero */
+
+    .events-page .events-hero {
+        height: 280px !important;
+        min-height: 280px !important;
+        padding: 30px 15px !important;
+    }
+
+    .events-page .events-hero h1,
+    .events-page .events-hero h2 {
+        font-size: 36px !important;
+    }
+
+    .events-page .events-hero p {
+        font-size: 16px !important;
+    }
+
+    /* Featured event */
+
+    .events-page .featured-event {
+        flex-direction: column !important;
+        gap: 25px !important;
+        margin: 40px 0 60px !important;
+    }
+
+    .featured-event h3 {
+        font-size: 30px;
+    }
+
+    .featured-event img {
+        height: 220px;
+    }
+
+    /* Upcoming events heading */
+
+    .events-page > .wp-block-heading {
+        font-size: 30px;
+    }
+
+    /* Event cards */
+
+    .events-page .events-grid {
+        flex-direction: column !important;
+        gap: 25px !important;
+    }
+
+    .events-grid img {
+        height: 220px;
+    }
+
+    .events-grid h3 {
+        font-size: 20px;
+    }
+
+    /* Load More */
+
+    .events-page .load-more-button .wp-block-button__link {
+        width: 100%;
+    }
+}
+.heading-shadow {
+    text-shadow: 0px 5px 3px rgba(216, 173, 29, 0.7);
+}
+
+
+
+
