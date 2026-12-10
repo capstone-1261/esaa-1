@@ -1,23 +1,17 @@
 <?php
-/**
- * Template Name: About Us Page
- */
+<!-- wp:group {"metadata":{"name":"Hero"},"align":"full","className":"esaa-resources-hero  esaa-mobile-hero","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"spacing":{"padding":{"top":"80px","bottom":"80px","left":"24px","right":"24px"},"blockGap":"0"},"background":{"backgroundImage":{"url":"http://emk-essa.local/wp-content/uploads/2026/11/image-27.png","id":218,"source":"file","title":"image 27"},"backgroundSize":"cover"},"dimensions":{"minHeight":"500px"}},"textColor":"white","layout":{"type":"flex","orientation":"vertical","justifyContent":"center","verticalAlignment":"center"}} -->
+<div class="wp-block-group alignfull esaa-resources-hero esaa-mobile-hero has-white-color has-text-color has-link-color" style="min-height:500px;padding-top:80px;padding-right:24px;padding-bottom:80px;padding-left:24px"><!-- wp:heading {"level":1,"className":"esaa-hero-title","style":{"typography":{"textAlign":"center"}}} -->
+<h1 class="wp-block-heading has-text-align-center esaa-hero-title">About Us</h1>
+<!-- /wp:heading -->
 
-get_header();
+<!-- wp:paragraph {"className":"esaa-resources-hero-p","style":{"typography":{"textAlign":"center","fontSize":"18px"}}} -->
+<p class="has-text-align-center esaa-resources-hero-p" style="font-size:18px"><strong>Students. Voices. Change</strong></p>
+<!-- /wp:paragraph -->
 
-get_template_part(
-    'template-parts/hero',
-    null,
-    [
-        'title'    => 'About Us',
-        'subtitle' => 'Students. Voices. Change',
-        'tagline'  => 'Building a stronger, more inclusive Edmonton.',
-        'bg_url'   => 'http://emk-essa.local/wp-content/uploads/2026/11/image-27.png',
-        'bg_id'    => 218,
-    ]
-);
-
-$about_content = <<<'HTML'
+<!-- wp:paragraph {"className":"esaa-resources-hero-p","style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center esaa-resources-hero-p">Building a stronger, more inclusive Edmonton.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 <!-- wp:group {"align":"full","className":"esaa-resources-content","style":{"spacing":{"padding":{"left":"20px","right":"20px","top":"32px","bottom":"32px"},"blockGap":"32px"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull esaa-resources-content" style="padding-top:32px;padding-right:20px;padding-bottom:32px;padding-left:20px"><!-- wp:group {"metadata":{"name":"Stack-who we are"},"className":"esaa-resources-intro","layout":{"type":"constrained"}} -->
 <div class="wp-block-group esaa-resources-intro"><!-- wp:heading -->
@@ -159,14 +153,7 @@ $about_content = <<<'HTML'
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
-HTML;
 
-echo do_blocks( $about_content );
-
-<?php
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
 
 wp_footer();
 ?>
