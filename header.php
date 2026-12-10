@@ -17,7 +17,11 @@
         <a class="esaa-brand" href="<?php echo esc_url(home_url('/')); ?>">
 
             <img
+<<<<<<< HEAD
                 src="<?php echo esc_url(get_template_directory_uri() .'/assets/images/esaa-logo.jpg'); ?>"
+=======
+                src="<?php echo esc_url(get_template_directory_uri() . '/images/esaa-logo.png'); ?>"
+>>>>>>> 2cc1dc7b3045f4d5a700a6df5e3948041c47187e
                 alt="ESAA logo"
                 class="esaa-logo"
             >

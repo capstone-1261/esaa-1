@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?php get_header(); ?>
 
 <main id="primary" class="site-main">
@@ -202,3 +203,6 @@ HTML
 </main>
 
 <?php get_footer(); ?>
+=======
+<?php get_header(); ?>
+>>>>>>> 2cc1dc7b3045f4d5a700a6df5e3948041c47187e
