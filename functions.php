@@ -219,7 +219,7 @@ function esaa_gallery_shortcode() {
 }
 add_shortcode( 'esaa_gallery', 'esaa_gallery_shortcode' );
 
-<?php
+
 function esaa_count_resources( $content, $block ) {
 
     // Get the dropdown's CSS classes.
@@ -284,7 +284,7 @@ add_filter(
     2
 );
 
-<?php
+
 add_filter( 'render_block_core/paragraph', function( $content, $block ) {
 
     $classes = explode( ' ', $block['attrs']['className'] ?? '' );

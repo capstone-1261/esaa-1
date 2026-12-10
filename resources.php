@@ -1,17 +1,23 @@
-<!-- wp:group {"metadata":{"name":"Hero"},"align":"full","className":"esaa-resources-hero  esaa-mobile-hero","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"spacing":{"padding":{"top":"80px","bottom":"80px","left":"24px","right":"24px"},"blockGap":"0"},"background":{"backgroundImage":{"url":"http://emk-essa.local/wp-content/uploads/2026/11/image-27.png","id":218,"source":"file","title":"image 27"},"backgroundSize":"cover"},"dimensions":{"minHeight":"500px"}},"textColor":"white","layout":{"type":"flex","orientation":"vertical","justifyContent":"center","verticalAlignment":"center"}} -->
-<div class="wp-block-group alignfull esaa-resources-hero esaa-mobile-hero has-white-color has-text-color has-link-color" style="min-height:500px;padding-top:80px;padding-right:24px;padding-bottom:80px;padding-left:24px"><!-- wp:heading {"level":1,"className":"esaa-hero-title","style":{"typography":{"textAlign":"center"}}} -->
-<h1 class="wp-block-heading has-text-align-center esaa-hero-title">Resources</h1>
-<!-- /wp:heading -->
+<?php
+/**
+ * Template Name: Resources Page
+ */
 
-<!-- wp:paragraph {"className":"esaa-resources-hero-p","style":{"typography":{"textAlign":"center","fontSize":"18px"}}} -->
-<p class="has-text-align-center esaa-resources-hero-p" style="font-size:18px"><strong>Students. Voices. Change</strong></p>
-<!-- /wp:paragraph -->
+get_header();
 
-<!-- wp:paragraph {"className":"esaa-resources-hero-p","style":{"typography":{"textAlign":"center"}}} -->
-<p class="has-text-align-center esaa-resources-hero-p">Building a stronger, more inclusive Edmonton.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+get_template_part(
+    'template-parts/hero',
+    null,
+    [
+        'title'    => 'Resources',
+        'subtitle' => 'Students. Voices. Change',
+        'tagline'  => 'Building a stronger, more inclusive Edmonton.',
+        'bg_url'   => 'http://emk-essa.local/wp-content/uploads/2026/11/image-27.png',
+        'bg_id'    => 218,
+    ]
+);
 
+$resources_content = <<<'HTML'
 <!-- wp:group {"className":"esaa-resources-content","style":{"spacing":{"margin":{"top":"0px","bottom":"0px"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group esaa-resources-content" style="margin-top:0px;margin-bottom:0px"><!-- wp:group {"className":"esaa-resources-intro","layout":{"type":"default"}} -->
 <div class="wp-block-group esaa-resources-intro"><!-- wp:heading -->
@@ -81,3 +87,8 @@
 <!-- /wp:social-links --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
+HTML;
+
+echo do_blocks( $resources_content );
+
+get_footer();
